@@ -1,0 +1,4 @@
+matplotlib==3.10.8
+numpy==2.4.4
+pillow==12.2.0
+pyinstaller==6.5.0
